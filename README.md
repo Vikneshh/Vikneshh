@@ -1,10 +1,10 @@
 <a href="https://vikneshh.vercel.app">
-  <img src="./assets/hero.svg" width="100%" alt="Vikneshh N, Full Stack Developer in Chennai. I build web apps that hold up under load: 12,000 simulated buyers, 0 items oversold, p95 latency 250 to 50 ms, 3 LLM fallback tiers, 0.8 s desktop LCP, SEO 100.">
+  <img src="./assets/hero.svg" width="100%" alt="Vikneshh N, Full Stack Developer in Chennai. I build web apps that stay fast and stay up: 12,000 simulated buyers, 0 items oversold, p95 latency 250 to 50 ms, 3 LLM fallback tiers, 0.8 s desktop LCP, SEO 100.">
 </a>
 
 <p align="center">
   <a href="https://vikneshh.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://vikneshh.vercel.app/Vikneshh_FullStack_Developer.pdf"><b>Résumé</b></a> &nbsp;·&nbsp;
+  <a href="https://vikneshh.vercel.app/Vikneshh_FullStack_Developer.pdf"><b>Resume</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/vikneshh"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:viknesh3012002@gmail.com"><b>Email</b></a>
 </p>
@@ -12,11 +12,11 @@
 <br>
 
 Full Stack Developer with **2.6+ years** of professional experience, currently Frontend Developer at **LateShipment.com**. I build full stack in React, Node and MongoDB, and in production I've shipped a RAG assistant and a homepage rebuild.
-Most of my work comes back to one question: **what happens when it gets busy?** For example, 12,000 buyers hitting one item at once, an LLM provider rate-limiting halfway through an answer, or a homepage that has to paint in under a second.
+I care about what users notice when things go wrong: **slow pages, dropped requests, a provider going down.**
 
 <br>
 
-## `~/under-load`
+## `~/selected-work`
 
 <a href="https://github.com/Vikneshh/flashdrop">
   <img src="./assets/flashdrop.svg" width="100%" alt="Flashdrop architecture: k6 buyers, waiting room with rate limits, Nginx, three stateless API servers, Redis Lua stock holds, BullMQ jobs into MongoDB. 0 items oversold, p95 cut 80 percent, 30 percent payment failures with no orders lost.">
@@ -75,22 +75,9 @@ It has JWT auth with protected routes, a paginated and filtered feed, bcrypt has
   <img src="https://skillicons.dev/icons?i=js,ts,react,redux,tailwind,nodejs,express,mongodb,redis,docker,nginx,aws,cloudflare,vercel,git&perline=8" alt="JavaScript, TypeScript, React, Redux, Tailwind CSS, Node.js, Express, MongoDB, Redis, Docker, Nginx, AWS, Cloudflare, Vercel, Git">
 </p>
 
-<sub><b>Also:</b> BullMQ · Socket.IO · JWT · Mongoose · Cloudflare Workers, D1 &amp; Vectorize · Groq · RAG · k6 load testing · PM2 · Render · Core Web Vitals · Technical SEO · Accessibility</sub>
+**Also:** BullMQ · Socket.IO · JWT · Mongoose · Cloudflare Workers, D1 &amp; Vectorize · Groq · RAG · k6 load testing · PM2 · Render · Core Web Vitals · Technical SEO · Accessibility
 
 <!--
   Now learning: add one line here only if it's true, e.g.
   <sub><b>Now learning:</b> ...</sub>
 -->
-
-## `~/activity`
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Vikneshh&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true&count_private=true&bg_color=0d0f14&text_color=9aa0b4&icon_color=4dd8ff&title_color=eef0f6&ring_color=ff4d8d&border_radius=16" height="165" alt="GitHub stats for Vikneshh">
-  <img src="https://streak-stats.demolab.com?user=Vikneshh&hide_border=true&border_radius=16&background=0d0f14&stroke=1f2430&ring=ff4d8d&fire=ffc93c&currStreakNum=eef0f6&sideNums=eef0f6&currStreakLabel=4dd8ff&sideLabels=9aa0b4&dates=5d6378" height="165" alt="GitHub contribution streak for Vikneshh">
-</p>
-
-<br>
-
-<p align="center">
-  <sub>Every number on this page comes from a load test, an audit, or production. Ask me how I measured any of them.</sub>
-</p>
